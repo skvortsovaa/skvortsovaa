@@ -20,12 +20,12 @@ Open to remote junior developer roles, part-time work and freelance projects.
 
 | Project | What it demonstrates |
 | --- | --- |
-| [FastAPI Product Service](https://github.com/skvortsovaa/TRSP_KR4) | REST APIs, validation, SQLAlchemy, database migrations, synchronous and asynchronous tests |
-| [SmartSpace Monitor](https://github.com/skvortsovaa/frmwrks_5sem) | Django web interface for room, sensor and environmental monitoring data |
+| [FastAPI Product Service](https://github.com/skvortsovaa/fastapi-product-service) | REST APIs, validation, SQLAlchemy, database migrations, synchronous and asynchronous tests |
+| [SmartSpace Monitor](https://github.com/skvortsovaa/smartspace-monitor) | Django web interface for room, sensor and environmental monitoring data |
 | [Aquarium Service](https://github.com/leha3221/aquarium) — team project | Java, Spring Boot, PostgreSQL; [my Fish backend module contribution](https://github.com/leha3221/aquarium/pull/1) |
 | [Flask CI/CD Pipeline](https://github.com/skvortsovaa/devops-ci-app) | Linting, pytest, Docker image build, container smoke tests and GitHub Actions |
 | [Terraform GitHub Lab](https://github.com/skvortsovaa/terraform-github) | Infrastructure as code and repository configuration |
-| [Express Avatar Generator](https://github.com/skvortsovaa/tipkr5) | Node.js API and a browser-based interface |
+| [Express Avatar Generator](https://github.com/skvortsovaa/express-avatar-generator) | Node.js API and a browser-based interface |
 
 ## Interests
 
